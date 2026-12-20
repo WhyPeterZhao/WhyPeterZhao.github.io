@@ -26,7 +26,7 @@ redirect_from:
 
 <div style="display: flex; align-items: center; margin-bottom: 0.5em;">
   <span style="flex:1;">
-    Hi👋! I'm <strong>Yanping Zhao (赵彦平)</strong>, a first-year master’s student at Tongji University supervised by Prof.Junqiao Zhao. 
+    Hi👋! I'm <strong>Yanping Zhao (赵彦平)</strong>, a second-year master’s student at Tongji University supervised by Prof.Junqiao Zhao. 
     <!-- currently working with <a href="https://yaomarkmu.github.io/" target="_blank">Yao (Mark) Mu</a> in <a href="https://scalelab-sjtu.github.io/" target="_blank">ScaleLab@SJTU</a>. Previously, I was a Research Assistant at 
     <a href="https://milab.westlake.edu.cn/index.html" target="_blank">MiLab</a>, 
     <a href="https://www.westlake.edu.cn/" target="_blank"><strong>Westlake University</strong></a> 
@@ -49,12 +49,12 @@ redirect_from:
 
 <div style="display: flex; align-items: center; margin-bottom: 0.5em;">
   <span style="flex:1;">
-  My research interests include <strong>Embodied AI</strong>, <strong>World Model</strong>, and <strong>Reinforcement Learning</strong>. My methodological preference is for approaches that are simple, clear, and extensible. I want to build robots with <strong>Generalizability, and Robustness</strong>. I am currently passionate about <strong>Vision-Language-Action Models (VLAs)</strong>. Feel free to reach out if you are interested in collaboration or potential opportunities. 
+  My research interests include <strong>Embodied AI</strong>, <strong>World Model</strong>, and <strong>Reinforcement Learning</strong>. My methodological preference is for approaches that are simple, clear, and extensible. I want to build robots with <strong>Generalizability, and Robustness</strong>. I am currently passionate about <strong>Vision-Language-Action Models (VLA)</strong> and <strong>Robot-Use Agents (RUA)</strong>. Feel free to reach out if you are interested in collaboration or potential opportunities. 
   </span>
 </div>
 
-# Experience
-<span class='anchor' id='-experience'></span>
+# Educations
+<span class='anchor' id='-educations'></span>
 
 <div style="display: flex; align-items: center; margin-bottom: 0.5em;">
   <span style="flex:1;">
@@ -62,6 +62,16 @@ redirect_from:
     - <em>2021.9-2025.7</em>: Bachelor of Computer Science and Technology, Tongji University
   </span>
   <img src="images/tju.png" alt="Tongji University" style="height:64px; margin-left:10px;">
+</div>
+
+# Internships
+<span class='anchor' id='-internships'></span>
+
+<div style="display: flex; align-items: center; margin-bottom: 0.5em;">
+  <span style="flex:1;">
+    - <em>2026.8.24-Now</em>: Embodied Foundation Model Training Framework Intern, Agibot, Shanghai
+  </span>
+  <img src="images/agibot.png" alt="Agibot" style="height:64px; margin-left:10px;">
 </div>
 
 <!-- <div style="display: flex; align-items: center; margin-bottom: 0.5em;">
@@ -93,7 +103,7 @@ redirect_from:
 
 **Yanping Zhao**, Hang Yu, Yiwei Wang, Chen Ye, Siyu Tian, Di Zhang, Qingjun Wang, Qian Chen, Junqiao Zhao, Chen Ye, Guang Chen
 
-- under review
+- ICLR 2027
 
 <!-- **Wei Xiao***, [Jiacheng Liu](https://jiachengliu3.github.io/), [Zifeng Zhuang](https://scholar.google.com/citations?user=-KANvNMAAAAJ&hl=zh-CN), Runze Suo, [Shangke Lyu](https://lsk-robot.github.io/)†, [Donglin Wang](https://scholar.google.com/citations?user=-fo6wdwAAAAJ&hl=zh-CN)† -->
 <!-- - [**Arxiv**](https://arxiv.org/abs/2505.16856) -->
@@ -109,7 +119,7 @@ redirect_from:
 
 Qian Chen, Junqiao Zhao, Hongtu Zhou, Hang Yu, **Yanping Zhao**, Chen Ye, Guang Chen 
 
-- under review
+- ICLR 2027
 
 <!-- **Wei Xiao***, [Jiacheng Liu](https://jiachengliu3.github.io/), [Zifeng Zhuang](https://scholar.google.com/citations?user=-KANvNMAAAAJ&hl=zh-CN), Runze Suo, [Shangke Lyu](https://lsk-robot.github.io/)†, [Donglin Wang](https://scholar.google.com/citations?user=-fo6wdwAAAAJ&hl=zh-CN)† -->
 <!-- - [**Arxiv**](https://arxiv.org/abs/2505.16856) -->
@@ -208,8 +218,34 @@ Renjie Wang*, [Shangke Lyu](https://lsk-robot.github.io/)†, Xin Lang, **Wei Xi
 </div>
 </div> -->
 
+## Agentic AI
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge"></div><img src='images/papers/HIERAMEM.png' alt="sym" height="200px" width=auto></div></div>
+<div class='paper-box-text' markdown="1">
+
+**HIERAMEM: Evidence-Anchored Hierarchical Memory for Self-Evolving LLM Agents**
+
+Xiying Chen, Junqiao Zhao, Zekai Zhu, **Yanping Zhao**, Chen Ye, Lianghua He, Guang Chen
+
+- under review
+</div>
+</div>
+
 # Honors and Awards
 <span class='anchor' id='-honors-and-awards'></span>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge"></div>
+<img src='images/awards/sxjm23.png' alt="sym" height="200px" width=auto>
+</div></div>
+<div class='paper-box-text' markdown="1">
+
+**The 23rd HUAWEI CUP China Postgraduate Mathematical Modeling Competition**
+
+Team: Xiying Chen, Wenjing Qiu, **Yanping Zhao**
+- National Third Prize - *2026.12*
+</div>
+</div>
+
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge"></div>
 <img src='images/awards/sxjm.png' alt="sym" height="200px" width=auto>
 </div></div>
